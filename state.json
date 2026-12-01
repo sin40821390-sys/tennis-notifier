@@ -1,15 +1,23 @@
 {
  "tokyo": {
-  "checked_at": "12/01 13:39",
+  "checked_at": "12/01 15:23",
   "slots": []
  },
  "kita": {
-  "checked_at": "12/01 13:39",
+  "checked_at": "12/01 15:23",
   "slots": []
  },
  "itabashi": {
-  "checked_at": "12/01 13:39",
+  "checked_at": "12/01 15:23",
   "slots": [
+   {
+    "site": "itabashi",
+    "place": "徳丸ヶ原庭球場 Ａ面",
+    "date": "2026-12-12",
+    "start": 13.0,
+    "end": 15.0,
+    "note": ""
+   },
    {
     "site": "itabashi",
     "place": "小豆沢庭球場 Ａ面（ナイター設備あり）",
