@@ -1,14 +1,23 @@
 {
  "tokyo": {
-  "checked_at": "12/02 00:19",
+  "checked_at": "12/02 10:18",
   "slots": []
  },
  "kita": {
-  "checked_at": "12/02 00:19",
-  "slots": []
+  "checked_at": "12/02 10:18",
+  "slots": [
+   {
+    "site": "kita",
+    "place": "桐ケ丘体育館庭球場 C面オムニ",
+    "date": "2026-12-19",
+    "start": 15,
+    "end": 17,
+    "note": ""
+   }
+  ]
  },
  "itabashi": {
-  "checked_at": "12/02 00:19",
+  "checked_at": "12/02 10:18",
   "slots": [
    {
     "site": "itabashi",
