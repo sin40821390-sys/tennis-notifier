@@ -1,10 +1,19 @@
 {
  "tokyo": {
-  "checked_at": "12/07 21:38",
-  "slots": []
+  "checked_at": "12/07 23:31",
+  "slots": [
+   {
+    "site": "tokyo",
+    "place": "浮間公園 テニス（人工芝）",
+    "date": "2026-12-11",
+    "start": 19.0,
+    "end": 21.0,
+    "note": "空き1面"
+   }
+  ]
  },
  "kita": {
-  "checked_at": "12/07 21:38",
+  "checked_at": "12/07 23:31",
   "slots": [
    {
     "site": "kita",
@@ -17,7 +26,7 @@
   ]
  },
  "itabashi": {
-  "checked_at": "12/07 21:38",
+  "checked_at": "12/07 23:31",
   "slots": []
  }
 }
