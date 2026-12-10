@@ -1,19 +1,11 @@
 {
  "tokyo": {
-  "checked_at": "12/10 09:46",
+  "checked_at": "12/10 11:59",
   "slots": []
  },
  "kita": {
-  "checked_at": "12/10 09:46",
+  "checked_at": "12/10 11:59",
   "slots": [
-   {
-    "site": "kita",
-    "place": "滝野川体育館庭球場 A面ハード",
-    "date": "2026-12-25",
-    "start": 18,
-    "end": 20,
-    "note": ""
-   },
    {
     "site": "kita",
     "place": "滝野川体育館庭球場 B面ハード",
@@ -25,16 +17,7 @@
   ]
  },
  "itabashi": {
-  "checked_at": "12/10 09:46",
-  "slots": [
-   {
-    "site": "itabashi",
-    "place": "新河岸庭球場 ９面",
-    "date": "2026-12-13",
-    "start": 13.0,
-    "end": 15.0,
-    "note": ""
-   }
-  ]
+  "checked_at": "12/10 11:59",
+  "slots": []
  }
 }
