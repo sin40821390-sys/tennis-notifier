@@ -1,10 +1,10 @@
 {
  "tokyo": {
-  "checked_at": "12/13 02:21",
+  "checked_at": "12/13 19:18",
   "slots": []
  },
  "kita": {
-  "checked_at": "12/13 02:21",
+  "checked_at": "12/13 19:18",
   "slots": [
    {
     "site": "kita",
@@ -13,123 +13,11 @@
     "start": 18,
     "end": 20,
     "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "桐ケ丘体育館庭球場 F面ハード",
-    "date": "2027-01-10",
-    "start": 11,
-    "end": 13,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "中央公園庭球場 A面オムニ",
-    "date": "2027-01-10",
-    "start": 15,
-    "end": 17,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "中央公園庭球場 B面オムニ",
-    "date": "2027-01-10",
-    "start": 18,
-    "end": 20,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "滝野川体育館庭球場 B面ハード",
-    "date": "2027-01-15",
-    "start": 18,
-    "end": 20,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "新河岸川庭球場 D面ハード",
-    "date": "2027-01-16",
-    "start": 15,
-    "end": 17,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "新河岸川庭球場 A面ハード",
-    "date": "2027-01-24",
-    "start": 15,
-    "end": 17,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "新河岸川庭球場 C面ハード",
-    "date": "2027-01-24",
-    "start": 13,
-    "end": 15,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "新河岸川庭球場 C面ハード",
-    "date": "2027-01-24",
-    "start": 15,
-    "end": 17,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "浮間舟渡庭球場 C面オムニ",
-    "date": "2027-01-24",
-    "start": 15,
-    "end": 17,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "滝野川体育館庭球場 C面ハード",
-    "date": "2027-01-26",
-    "start": 18,
-    "end": 20,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "新河岸川庭球場 E面ハード",
-    "date": "2027-01-30",
-    "start": 15,
-    "end": 17,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "桐ケ丘体育館庭球場 F面ハード",
-    "date": "2027-01-31",
-    "start": 11,
-    "end": 13,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "滝野川体育館庭球場 C面ハード",
-    "date": "2027-01-31",
-    "start": 13,
-    "end": 15,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "新河岸川庭球場 A面ハード",
-    "date": "2027-01-31",
-    "start": 15,
-    "end": 17,
-    "note": ""
    }
   ]
  },
  "itabashi": {
-  "checked_at": "12/13 00:33",
+  "checked_at": "12/13 19:18",
   "slots": []
  }
 }
