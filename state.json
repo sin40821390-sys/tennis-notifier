@@ -1,14 +1,23 @@
 {
  "tokyo": {
-  "checked_at": "12/21 18:40",
+  "checked_at": "12/22 01:50",
   "slots": []
  },
  "kita": {
-  "checked_at": "12/21 18:40",
-  "slots": []
+  "checked_at": "12/22 01:50",
+  "slots": [
+   {
+    "site": "kita",
+    "place": "滝野川体育館庭球場 B面ハード",
+    "date": "2027-01-05",
+    "start": 18,
+    "end": 20,
+    "note": ""
+   }
+  ]
  },
  "itabashi": {
-  "checked_at": "12/21 18:40",
+  "checked_at": "12/22 01:50",
   "slots": []
  }
 }
