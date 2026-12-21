@@ -1,39 +1,23 @@
 {
  "tokyo": {
-  "checked_at": "12/21 02:46",
-  "slots": []
- },
- "kita": {
-  "checked_at": "12/21 02:46",
+  "checked_at": "12/21 11:40",
   "slots": [
    {
-    "site": "kita",
-    "place": "新河岸川庭球場 A面ハード",
-    "date": "2027-01-24",
-    "start": 15,
-    "end": 17,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "新河岸川庭球場 C面ハード",
-    "date": "2027-01-24",
-    "start": 15,
-    "end": 17,
-    "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "浮間舟渡庭球場 C面オムニ",
-    "date": "2027-01-24",
-    "start": 15,
-    "end": 17,
-    "note": ""
+    "site": "tokyo",
+    "place": "浮間公園 テニス（人工芝）",
+    "date": "2026-12-25",
+    "start": 19.0,
+    "end": 21.0,
+    "note": "空き1面"
    }
   ]
  },
+ "kita": {
+  "checked_at": "12/21 11:40",
+  "slots": []
+ },
  "itabashi": {
-  "checked_at": "12/20 23:53",
+  "checked_at": "12/21 11:40",
   "slots": []
  }
 }
