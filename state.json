@@ -1,10 +1,10 @@
 {
  "tokyo": {
-  "checked_at": "12/25 16:38",
+  "checked_at": "12/25 21:37",
   "slots": []
  },
  "kita": {
-  "checked_at": "12/25 16:38",
+  "checked_at": "12/25 21:37",
   "slots": [
    {
     "site": "kita",
@@ -17,7 +17,7 @@
   ]
  },
  "itabashi": {
-  "checked_at": "12/25 16:38",
+  "checked_at": "12/25 21:37",
   "slots": [
    {
     "site": "itabashi",
