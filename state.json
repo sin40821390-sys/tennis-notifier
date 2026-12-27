@@ -1,10 +1,10 @@
 {
  "tokyo": {
-  "checked_at": "12/27 16:06",
+  "checked_at": "12/27 21:05",
   "slots": []
  },
  "kita": {
-  "checked_at": "12/27 16:06",
+  "checked_at": "12/27 21:05",
   "slots": [
    {
     "site": "kita",
@@ -13,19 +13,11 @@
     "start": 18,
     "end": 20,
     "note": ""
-   },
-   {
-    "site": "kita",
-    "place": "桐ケ丘体育館庭球場 F面ハード",
-    "date": "2027-01-11",
-    "start": 15,
-    "end": 17,
-    "note": ""
    }
   ]
  },
  "itabashi": {
-  "checked_at": "12/27 16:06",
+  "checked_at": "12/27 21:05",
   "slots": [
    {
     "site": "itabashi",
