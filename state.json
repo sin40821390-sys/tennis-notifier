@@ -1,10 +1,10 @@
 {
  "tokyo": {
-  "checked_at": "12/28 23:51",
+  "checked_at": "12/29 05:47",
   "slots": []
  },
  "kita": {
-  "checked_at": "12/28 23:51",
+  "checked_at": "12/29 05:47",
   "slots": [
    {
     "site": "kita",
@@ -13,12 +13,68 @@
     "start": 18,
     "end": 20,
     "note": ""
+   },
+   {
+    "site": "kita",
+    "place": "新河岸川庭球場 C面ハード",
+    "date": "2027-01-24",
+    "start": 15,
+    "end": 17,
+    "note": ""
    }
   ]
  },
  "itabashi": {
-  "checked_at": "12/28 23:51",
+  "checked_at": "12/29 05:47",
   "slots": [
+   {
+    "site": "itabashi",
+    "place": "小豆沢庭球場 Ａ面（ナイター設備あり）",
+    "date": "2027-03-22",
+    "start": 9.0,
+    "end": 11.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "小豆沢庭球場 Ａ面（ナイター設備あり）",
+    "date": "2027-03-21",
+    "start": 11.0,
+    "end": 13.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "小豆沢庭球場 Ａ面（ナイター設備あり）",
+    "date": "2027-03-27",
+    "start": 13.0,
+    "end": 15.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "小豆沢庭球場 Ａ面（ナイター設備あり）",
+    "date": "2027-03-21",
+    "start": 17.0,
+    "end": 19.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "小豆沢庭球場 Ａ面（ナイター設備あり）",
+    "date": "2027-03-28",
+    "start": 17.0,
+    "end": 19.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "小豆沢庭球場 Ａ面（ナイター設備あり）",
+    "date": "2027-03-06",
+    "start": 19.0,
+    "end": 21.0,
+    "note": ""
+   },
    {
     "site": "itabashi",
     "place": "小豆沢庭球場 Ａ面（ナイター設備あり）",
@@ -70,7 +126,23 @@
    {
     "site": "itabashi",
     "place": "小豆沢庭球場 Ｂ面（ナイター設備あり）",
+    "date": "2027-03-28",
+    "start": 17.0,
+    "end": 19.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "小豆沢庭球場 Ｂ面（ナイター設備あり）",
     "date": "2027-03-09",
+    "start": 19.0,
+    "end": 21.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "小豆沢庭球場 Ｂ面（ナイター設備あり）",
+    "date": "2027-03-14",
     "start": 19.0,
     "end": 21.0,
     "note": ""
@@ -111,8 +183,40 @@
     "site": "itabashi",
     "place": "徳丸ヶ原庭球場 Ａ面",
     "date": "2027-03-07",
+    "start": 9.0,
+    "end": 11.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "徳丸ヶ原庭球場 Ａ面",
+    "date": "2027-03-14",
+    "start": 11.0,
+    "end": 13.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "徳丸ヶ原庭球場 Ａ面",
+    "date": "2027-03-07",
     "start": 13.0,
     "end": 15.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "徳丸ヶ原庭球場 Ｂ面",
+    "date": "2027-03-20",
+    "start": 9.0,
+    "end": 11.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "徳丸ヶ原庭球場 Ｂ面",
+    "date": "2027-03-28",
+    "start": 11.0,
+    "end": 13.0,
     "note": ""
    },
    {
@@ -125,10 +229,130 @@
    },
    {
     "site": "itabashi",
+    "place": "徳丸ヶ原庭球場 Ｂ面",
+    "date": "2027-03-21",
+    "start": 13.0,
+    "end": 15.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 １面",
+    "date": "2027-03-28",
+    "start": 11.0,
+    "end": 13.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 １面",
+    "date": "2027-03-28",
+    "start": 15.0,
+    "end": 17.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ３面",
+    "date": "2027-03-07",
+    "start": 11.0,
+    "end": 13.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ３面",
+    "date": "2027-03-06",
+    "start": 13.0,
+    "end": 15.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ３面",
+    "date": "2027-03-20",
+    "start": 15.0,
+    "end": 17.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ４面",
+    "date": "2027-03-21",
+    "start": 11.0,
+    "end": 13.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
     "place": "新河岸庭球場 ４面",
     "date": "2027-03-06",
     "start": 13.0,
     "end": 15.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ４面",
+    "date": "2027-03-20",
+    "start": 15.0,
+    "end": 17.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ７面",
+    "date": "2027-03-07",
+    "start": 13.0,
+    "end": 15.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ７面",
+    "date": "2027-03-22",
+    "start": 15.0,
+    "end": 17.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ８面",
+    "date": "2027-03-07",
+    "start": 9.0,
+    "end": 11.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ８面",
+    "date": "2027-03-21",
+    "start": 13.0,
+    "end": 15.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ８面",
+    "date": "2027-03-28",
+    "start": 13.0,
+    "end": 15.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ９面",
+    "date": "2027-03-20",
+    "start": 11.0,
+    "end": 13.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "新河岸庭球場 ９面",
+    "date": "2027-03-28",
+    "start": 11.0,
+    "end": 13.0,
     "note": ""
    },
    {
@@ -175,6 +399,14 @@
     "site": "itabashi",
     "place": "東板橋庭球場３面（土日祝の抽選申込はソフトのみ可）",
     "date": "2027-03-22",
+    "start": 15.0,
+    "end": 17.0,
+    "note": ""
+   },
+   {
+    "site": "itabashi",
+    "place": "東板橋庭球場３面（土日祝の抽選申込はソフトのみ可）",
+    "date": "2027-03-27",
     "start": 15.0,
     "end": 17.0,
     "note": ""
